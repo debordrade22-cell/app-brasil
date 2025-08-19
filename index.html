@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tela Inicial - App</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: url("img/imagen1.jpg") no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+
+    header {
+      width: 100%;
+      display: flex;
+      justify-content: flex-start;
+      padding: 20px;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    header img {
+      width: 45px;
+    }
+
+    .footer {
+      width: 100%;
+      max-width: 420px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: auto;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 16px;
+      margin: 6px 0;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-outline {
+      border: 1.5px solid white;
+      background: rgba(0,0,0,0.25);
+      color: white;
+    }
+
+    .btn-yellow {
+      background: #ffeb00;
+      color: #0033a0;
+      border: none;
+    }
+
+    /* Card ajustado */
+    .card {
+      width: 100%;
+      background: white;
+      border-radius: 15px;
+      padding: 15px;
+      margin-top: 15px;
+      margin-bottom: 10px;
+      color: #333;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-content {
+      display: flex;
+      justify-content: space-between; /* texto à esquerda e ícone à direita */
+      align-items: center;
+      width: 100%;
+    }
+
+    .card-text h3 {
+      color: #3b46f0;
+      margin-bottom: 5px;
+      font-size: 16px;
+    }
+
+    .card-text p {
+      font-size: 14px;
+    }
+
+    .card img {
+      width: 55px;
+    }
+
+    .btn-card {
+      width: 100%;
+      background: #3b46f0;
+      color: white;
+      border: none;
+      padding: 12px 0;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 480px) {
+      .footer {
+        padding: 15px;
+      }
+
+      .btn {
+        font-size: 15px;
+        padding: 14px;
+      }
+
+      .card {
+        padding: 12px;
+      }
+
+      .btn-card {
+        font-size: 13px;
+        padding: 10px 0;
+      }
+
+      .card img {
+        width: 45px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="img/logo-bb.png" alt="Logo Banco do Brasil">
+  </header>
+
+  <div class="footer">
+    <div class="btn btn-outline" id="acessarConta">ACESSAR SUA CONTA</div>
+    <div class="btn btn-yellow">QUERO SER CLIENTE</div>
+
+    <div class="card">
+      <div class="card-content">
+        <div class="card-text">
+          <h3>Meu imóvel</h3>
+          <p>Finance e acompanhe sua obra aqui.</p>
+        </div>
+        <img src="img/icone-casa.png" alt="Ícone Casa">
+      </div>
+      <button class="btn-card">SIMULE AQUI</button>
+    </div>
+  </div>
+
+  <script>
+    // Redireciona ao clicar no botão "ACESSAR SUA CONTA"
+    document.getElementById("acessarConta").addEventListener("click", function() {
+      window.location.href = "index2.html";
+    });
+  </script>
+
+</body>
+</html>
